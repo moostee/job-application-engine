@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: jac
+      POSTGRES_PASSWORD: jac
+      POSTGRES_DB: jac
+    ports:
+      - "5432:5432"
+    volumes:
+      - jac_postgres:/var/lib/postgresql/data
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - jac_redis:/data
+
+volumes:
+  jac_postgres:
+  jac_redis:
+

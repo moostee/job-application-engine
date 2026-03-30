@@ -1,0 +1,28 @@
+{
+  "name": "job-application-copilot",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=18.13.0"
+  },
+  "scripts": {
+    "dev": "npm run dev -ws",
+    "build": "npm run build -ws",
+    "lint": "npm run lint -ws",
+    "test": "npm run test -ws",
+    "format": "prettier . --write",
+    "compose:up": "docker compose up -d",
+    "compose:down": "docker compose down",
+    "db:migrate": "npm -w @jac/db run migrate",
+    "db:seed": "npm -w @jac/db run seed"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "eslint": "^8.57.1",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  }
+}

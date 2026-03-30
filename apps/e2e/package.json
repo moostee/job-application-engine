@@ -1,0 +1,15 @@
+{
+  "name": "@jac/e2e",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"(e2e) no build\"",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^20.11.30",
+    "typescript": "^5.8.2"
+  }
+}
+

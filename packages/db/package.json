@@ -1,0 +1,21 @@
+{
+  "name": "@jac/db",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "migrate": "ts-node scripts/migrate.ts",
+    "seed": "ts-node scripts/seed.ts",
+    "lint": "echo \"(db) lint TBD\"",
+    "test": "echo \"(db) no tests yet\""
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "pg": "^8.16.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
+
